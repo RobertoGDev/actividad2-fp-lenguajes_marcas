@@ -1,0 +1,25 @@
+# Editor configuration
+.vscode/
+.idea/
+
+# Windows system files
+desktop.ini
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+*.tmp
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
+
+# Cache
+.cache/

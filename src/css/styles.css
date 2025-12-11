@@ -1,0 +1,225 @@
+/* General */
+section {
+    margin-bottom: 2rem;
+}
+
+h1, h2 {
+    color: color-mix(in srgb, var(--bs-yellow) , black 30%);
+    margin-bottom: 2rem;
+}
+
+strong {
+    color: var(--bs-purple);
+}
+
+.navbar-brand, .footer-brand {
+    height: 45px;
+    filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+.navbar, summary, footer {
+  background-color: var(--bs-yellow);
+}
+
+.btn-primary {
+    background-color: var(--bs-purple);
+    border-color: var(--bs-purple);
+    transition: all 0.3s ease;
+    animation: scale 3s ease-in-out infinite;
+    transform: scale(1);
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+    background-color: color-mix(in srgb, var(--bs-purple) , black 30%);
+    border-color:  color-mix(in srgb, var(--bs-purple) , black 30%);
+    /* stop animacion */
+    animation-play-state: paused;
+}
+
+/* Dark o light mode */
+
+.form-check {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80px;
+    padding: 0;
+}
+
+.theme-icon {
+    width: 25px;
+}
+
+.form-check-input {
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.form-switch .form-check-input:checked {
+    background-color: var(--bs-purple);
+    border-color: var(--bs-purple);
+}
+
+.form-check-label {
+    font-size: 1.3rem;
+}
+
+#gallery .table-gallery{
+  background-color: var(--bs-gray-200);
+  color: var(--text-primary-light);
+}
+
+/* Home */
+.caa p a{
+    position: absolute;
+    right: 10px;
+    bottom: 25px;
+}
+
+/* Sobre mi */
+
+.row-gallery {
+  height: 150px;
+  width: 150px;
+  text-align: center;
+  vertical-align: middle;
+  background-color: transparent !important;
+  border-bottom: none !important;
+}
+
+.tech-logo {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.table-gallery {
+    width: max-content;
+}
+
+summary {
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    padding: 10px;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+#list-interest {
+    list-style: none;
+    padding-left: 0;
+}
+
+#list-interest li::before {
+    content: "";
+    position: relative;
+    top: -5px;
+    margin: 0 10px;
+    display: inline-block;
+    width: 10px;
+    height: 0;
+    border-bottom: 2px solid color-mix(in srgb, var(--bs-yellow) , black 30%);
+}
+
+#list-priorities li::marker {
+    display: inline-block;
+    margin-right: 20px;
+    color: color-mix(in srgb, var(--bs-yellow) , black 30%);
+}
+
+#list-interest li,
+#list-priorities li {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+#table-skills td:nth-child(1) {
+    min-width: 100px;
+    vertical-align: middle;
+}
+
+#table-skills td:nth-child(2) {
+    width: 100%;
+    min-width: 250px;
+}
+
+
+
+/* temas */
+
+.theme-light {
+    display: block !important;
+}
+
+.theme-dark {
+    display: none !important;
+}
+
+[data-bs-theme="dark"] strong {
+    color: color-mix(in srgb, var(--bs-yellow) , white 50%);
+}
+
+[data-bs-theme="dark"] .theme-light {
+    display: none !important;
+}
+
+[data-bs-theme="dark"] .theme-dark {
+    display: block !important;
+}
+
+
+
+[data-bs-theme="dark"] .btn-primary{
+    background-color: color-mix(in srgb, var(--bs-yellow) , white 50%);
+    border-color: color-mix(in srgb, var(--bs-yellow) , white 50%);
+    color: var(--bs-dark);
+}
+
+[data-bs-theme="dark"] .btn-primary:hover, [data-bs-theme="dark"] .btn-primary:focus, [data-bs-theme="dark"] .btn-primary:active {
+    background-color: color-mix(in srgb, var(--bs-yellow) , white 80%);
+    border-color: color-mix(in srgb, var(--bs-yellow) , white 80%);
+    color: var(--bs-dark);
+}
+
+
+
+[data-bs-theme="dark"] .navbar, [data-bs-theme="dark"] summary, [data-bs-theme="dark"] footer, [data-bs-theme="dark"] ul li::before {
+  background-color: var(--bs-purple);
+}
+
+
+
+[data-bs-theme="dark"] #list-interest li::before {
+    border-bottom: 2px solid color-mix(in srgb, var(--bs-purple) , white 50%);
+}
+
+[data-bs-theme="dark"] h1, [data-bs-theme="dark"] h2 {
+    color: color-mix(in srgb, var(--bs-purple) , white 70%);
+}
+
+[data-bs-theme="dark"] #list-priorities li::marker {
+    color: color-mix(in srgb, var(--bs-purple) , white 50%);
+}
+
+[data-bs-theme="dark"] #gallery .table-gallery {
+  background-color: var(--bs-gray-700);
+  color: var(--text-primary-dark);
+}
+
+
+/* Animacion */
+
+@keyframes scale {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
